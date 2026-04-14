@@ -42,7 +42,7 @@ lazy_static = "1.4.0"
 anyhow = "1.0.34"
 log = "0.4.11"
 thiserror = "1.0.22"
-rand = "0.8.2"
+rand = "0.9.3"
 
 # http deps
 tokio = { version = "1.1.0", features = ["macros", "rt", "rt-multi-thread"], optional = true }
